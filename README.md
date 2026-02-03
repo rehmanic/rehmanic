@@ -1,6 +1,5 @@
-- 👋 Hi, I’m Abdur Rehman
-- 👀 I’m interested in Full Stack Software Development.
-- 🌱 I’m currently learning Computer Networks.
+- 👋 Hi, I’m Abdur Rehman. A Software Engineering Graduate. 
+- 👀 I’m a Full Stack Web Developer.
 - 💞️ I’m looking to collaborate on Web-based projects.
 - 📫 abdurrehman.swe@gmail.com
 - Portfolio: abdurrehmanswe.vercel.app
