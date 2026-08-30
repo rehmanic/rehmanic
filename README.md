@@ -9,7 +9,7 @@
 
 ### About Me
 Hi 👋, I am Rehman. 
-A Software Engineering graduate with an interest in web apps 🕸️, opensource 💞️ and AI 🤖.
+A Software Engineer and a Full Stack Developer. I love designing software products.
 ![GIF](https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExNG9mYXNsdnFzamg1aGo1MWZ1NXZibW1yNHAyMXh1ZjFqdHZsdWZzZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/H03PuVdwREB21ANkLX/giphy.gif)
 
 ### Tech Stack
